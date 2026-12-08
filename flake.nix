@@ -28,7 +28,7 @@
 
           src = self;
 
-          vendorHash = "sha256-aBWVqIVZWaAVbBagREMsz0xpkv502bcXfS5sYKWHV8Y=";
+          vendorHash = "sha256-4+5GMYQ7q2tCOTgac8xmcLr0tHu8j6e0Ay1s7Pz3SqA=";
 
           subPackages = [ "." ];
           ldflags = [ "-s" "-w" ];
